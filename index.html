@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر التيشيرتات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>متجر التيشيرتات الاحترافي</h1>
+</header>
+
+<div class="products">
+
+    <div class="card">
+        <img src="images/black-shirt.jpg">
+        <h2>تيشيرت Monster</h2>
+        <p>السعر: 250 جنيه</p>
+        <button onclick="addToCart('تيشيرت Monster',250)">
+            أضف للسلة
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="images/orange-shirt.jpg">
+        <h2>تيشيرت برتقالي</h2>
+        <p>السعر: 200 جنيه</p>
+        <button onclick="addToCart('تيشيرت برتقالي',200)">
+            أضف للسلة
+        </button>
+    </div>
+
+</div>
+
+<div class="cart">
+    <h2>🛒 السلة</h2>
+    <ul id="cartItems"></ul>
+    <h3 id="total">الإجمالي: 0 جنيه</h3>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
